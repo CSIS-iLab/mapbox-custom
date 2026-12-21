@@ -33,11 +33,11 @@ div#results {
 }
 
 .translate description mobile-toggle {
-  color: #747D82;
+  color: #747d82;
   font-size: 12px;
   line-height: 16px;
-  font-family: 'Open Sans', Arial, Helvetica, sans-serif;
-  font-weight: 400; 
+  font-family: "Open Sans", Arial, Helvetica, sans-serif;
+  font-weight: 400;
 }
 
 .mobile-toggle translate {
@@ -49,10 +49,10 @@ div#results {
   margin: 16px 0 4px;
 }
 
-.ul {
-  font: 12px/16px 'Open Sans';
-  /* cursor: pointer; */
+ul {
   color: #000;
+  list-style-type: none;
+  padding: 0;
 }
 
 .colorKey,
@@ -67,17 +67,17 @@ div#results {
   border-radius: 20px;
 }
 
-.colorKey[name='United States'] {
+.colorKey[name="United States"] {
   background-color: #3969ac;
   border-radius: 50%;
 }
 
-.colorKey[name='Australia'] {
+.colorKey[name="Australia"] {
   background-color: #11a579;
   border-radius: 50%;
 }
 
-.colorKey[name='China'] {
+.colorKey[name="China"] {
   background-color: #ca6d92;
   border-radius: 50%;
 }
@@ -101,12 +101,16 @@ label {
 .popupEntryStyle {
   padding: 0;
   margin: 0;
-  font: 12px/20px 'Open Sans',sans-serif;
-  -webkit-tap-highlight-color: rgba(0,0,0,0);
+  font:
+    12px/20px "Open Sans",
+    sans-serif;
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
 }
 
 p {
-  font: 12px/20px 'Open Sans',sans-serif;
+  font:
+    12px/20px "Open Sans",
+    sans-serif;
 }
 
 #copyright_bug {
@@ -123,7 +127,7 @@ p {
 .leaflet-popup-content-wrapper,
 .leaflet-popup-tip {
   background-color: #e4e3e3;
-  box-shadow: 0 3px 14px rgba(0,0,0,0.4);
+  box-shadow: 0 3px 14px rgba(0, 0, 0, 0.4);
   border-radius: 6px;
 }
 
@@ -196,8 +200,10 @@ aside.toolbox .ui {
   border-radius: 3px;
   z-index: 2;
   transform-origin: 4px 0px;
-  transition: transform 0.5s cubic-bezier(0.77, 0.2, 0.05, 1),
-    background 0.5s cubic-bezier(0.77, 0.2, 0.05, 1), opacity 0.55s ease;
+  transition:
+    transform 0.5s cubic-bezier(0.77, 0.2, 0.05, 1),
+    background 0.5s cubic-bezier(0.77, 0.2, 0.05, 1),
+    opacity 0.55s ease;
 }
 
 .hamburger span:nth-child(1) {
@@ -234,7 +240,6 @@ leaflet-control {
   font-family: "Open Sans Condensed, sans-serif";
   color: #000;
 }
-
 
 /* FOR DISPLAYS ≤ 425px */
 
@@ -296,7 +301,6 @@ leaflet-control {
   }
 }
 
-
 .transparent-icon {
   background-color: transparent;
 }
@@ -304,7 +308,7 @@ leaflet-control {
 .my-div-icon {
   background-color: transparent;
   border-radius: 50%;
-  border: 1px solid gray; 
+  border: 1px solid gray;
 }
 
 /* hide zoom bar level */
